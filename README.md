@@ -18,7 +18,7 @@ pnpm preview
 
 ## Публикация
 
-Когда будете готовы к публикации, создайте репозиторий `MatriX-VAC/forma-i-svet` и отправьте туда содержимое папки проекта вместе с `.github/workflows/pages.yml`. В **Settings → Pages → Source** выберите **GitHub Actions**. Затем откройте **Actions → GitHub Pages → Run workflow** и выберите основную ветку. Pull request запускает проверку сборки. Ручной запуск с основной ветки собирает и публикует `dist/`. [Документация GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
+В **Settings → Pages → Source** выберите **GitHub Actions**. Workflow в `.github/workflows/pages.yml` собирает и публикует `dist/` при обновлении ветки `main`. Pull request запускает проверку сборки. Для ручного обновления откройте **Actions → GitHub Pages → Run workflow** и выберите `main`. [Документация GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
 
 Ожидаемый адрес после публикации — [matrix-vac.github.io/forma-i-svet](https://matrix-vac.github.io/forma-i-svet/).
 
