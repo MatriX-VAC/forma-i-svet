@@ -20,7 +20,7 @@ pnpm preview
 
 В **Settings → Pages → Source** выберите **GitHub Actions**. Workflow в `.github/workflows/pages.yml` собирает и публикует `dist/` при обновлении ветки `main`. Pull request запускает проверку сборки. Для ручного обновления откройте **Actions → GitHub Pages → Run workflow** и выберите `main`. [Документация GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
 
-Ожидаемый адрес после публикации — [matrix-vac.github.io/forma-i-svet](https://matrix-vac.github.io/forma-i-svet/).
+Опубликованный сайт доступен по адресу [matrix-vac.github.io/forma-i-svet](https://matrix-vac.github.io/forma-i-svet/).
 
 ## Контент и ставки
 
